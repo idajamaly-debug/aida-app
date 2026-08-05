@@ -1,0 +1,18 @@
+{
+  "name": "FitDNA AI Coach",
+  "short_name": "FitDNA",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#05070A",
+  "theme_color": "#D6B25E",
+  "description": "Premium AI-powered fitness coaching platform.",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icons/Icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

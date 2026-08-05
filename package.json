@@ -1,0 +1,9 @@
+{
+  "name": "fitdna-ai-coach-web",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "build": "cd mobile && bash scripts/vercel_build.sh",
+    "deploy": "vercel --prod"
+  }
+}
