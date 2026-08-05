@@ -1,0 +1,14 @@
+{
+  "app_title": "FitDNA AI Coach",
+  "onboarding_title": "شروع مربی شخصی",
+  "select_language": "زبان خود را انتخاب کنید",
+  "choose_goal": "هدف تناسب اندام را انتخاب کنید",
+  "continue": "ادامه",
+  "body_analysis": "تحلیل بدن",
+  "body_analysis_pending": "عکس روبرو، کنار و پشت را بارگذاری کنید. تحلیل بینایی پس از اتصال ارائه‌دهنده AI اجرا می‌شود.",
+  "weekly_plan": "برنامه تمرینی هفتگی",
+  "workouts": "تمرین‌ها",
+  "nutrition": "تغذیه",
+  "progress": "پیشرفت",
+  "premium": "پریمیوم"
+}
