@@ -1,0 +1,14 @@
+{
+  "app_title": "FitDNA AI Coach",
+  "onboarding_title": "Accueil coach personnel",
+  "select_language": "Choisissez votre langue",
+  "choose_goal": "Choisissez votre objectif",
+  "continue": "Continuer",
+  "body_analysis": "Analyse corporelle",
+  "body_analysis_pending": "Importez les photos de face, profil et dos. L’analyse IA sera lancée lorsqu’un fournisseur sera configuré.",
+  "weekly_plan": "Plan hebdomadaire",
+  "workouts": "Entraînements",
+  "nutrition": "Nutrition",
+  "progress": "Progrès",
+  "premium": "Premium"
+}

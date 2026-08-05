@@ -1,0 +1,14 @@
+{
+  "app_title": "FitDNA AI Coach",
+  "onboarding_title": "Kişisel koç başlangıcı",
+  "select_language": "Dilini seç",
+  "choose_goal": "Fitness hedefini seç",
+  "continue": "Devam",
+  "body_analysis": "Vücut analizi",
+  "body_analysis_pending": "Ön, yan ve arka fotoğrafları yükleyin. AI görüntü analizi sağlayıcı ayarlanınca çalışır.",
+  "weekly_plan": "Haftalık antrenman planı",
+  "workouts": "Antrenmanlar",
+  "nutrition": "Beslenme",
+  "progress": "İlerleme",
+  "premium": "Premium"
+}
