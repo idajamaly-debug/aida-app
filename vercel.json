@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "buildCommand": "cd mobile && bash scripts/vercel_build.sh",
+  "outputDirectory": "mobile/build/web",
+  "installCommand": "echo 'Flutter is installed during build'",
+  "framework": null,
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
